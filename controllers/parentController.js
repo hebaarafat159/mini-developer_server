@@ -43,6 +43,8 @@ async function addParent(req) {
                 mobile: req.mobile,
                 hear_about_us: req.hear_about_us,
                 questions: req.questions,
+                accept_terms: req.accept_terms,
+                accept_markitting_news: req.accept_markitting_news,
                 lastLoginTime: new Date().getTime()
             })
             parentObj = await newParent.save();

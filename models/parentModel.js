@@ -8,6 +8,8 @@ const userSchema = new Schema({
     mobile: { type: String, required: true },
     hear_about_us: { type: String },
     questions: { type: String },
+    accept_terms: { type: Boolean, default: false },
+    accept_markitting_news: { type: Boolean, default: false },
     lastLoggedinTime:
     {
         type: Number,
